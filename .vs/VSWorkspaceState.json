@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\services",
+    "\\src\\services\\UserService",
+    "\\src\\services\\UserService\\Controllers",
+    "\\src\\services\\UserService\\Data",
+    "\\src\\services\\UserService\\Models"
+  ],
+  "PreviewInSolutionExplorer": false
+}
